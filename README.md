@@ -84,8 +84,8 @@ Never commit your `.env` file. Make sure it is listed in `.gitignore`.
 - [x] Summary and main objective generation
 - [ ] Finish embedding the remaining papers
 - [ ] Keyword search interface
-- [ ] WordPress front end
-- [ ] Deploy and share demo
+- [x] WordPress front end
+- [x] Deploy and share demo
 
 ## Author
 
