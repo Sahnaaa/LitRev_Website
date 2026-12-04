@@ -52,7 +52,7 @@ Result table columns: Name, Year, Title, Summary, Main Objective.
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/<your-username>/LitRev_Website.git
+git clone https://github.com/<Sahnaa>/LitRev_Website.git
 cd LitRev_Website
 
 # 2. Create and activate a virtual environment (Windows)
@@ -91,3 +91,4 @@ Never commit your `.env` file. Make sure it is listed in `.gitignore`.
 
 **Sahana Bhat**
 MCA graduate | Python, ML, NLP, GenAI, RAG, Graph RAG
+Wordpress Work Done almost 70% just the UI/UX part is remaining!
