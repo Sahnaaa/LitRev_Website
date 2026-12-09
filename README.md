@@ -82,8 +82,8 @@ Never commit your `.env` file. Make sure it is listed in `.gitignore`.
 - [x] Gemini embeddings on Paper nodes
 - [x] Vector search retrieval
 - [x] Summary and main objective generation
-- [ ] Finish embedding the remaining papers
-- [ ] Keyword search interface
+- [ x] Finish embedding the remaining papers
+- [ x] Keyword search interface
 - [x] WordPress front end
 - [x] Deploy and share demo
 
