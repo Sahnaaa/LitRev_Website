@@ -92,3 +92,4 @@ Never commit your `.env` file. Make sure it is listed in `.gitignore`.
 **Sahana Bhat**
 MCA graduate | Python, ML, NLP, GenAI, RAG, Graph RAG
 Wordpress Work Done almost 70% just the UI/UX part is remaining!
+The pending work need to be completed ASAP
